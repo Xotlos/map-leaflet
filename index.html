@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte des circuits automobiles en France</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- Make sure you put this AFTER Leaflet's CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+
+</head>
+
+<body>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+    <script>
+        var map = L.map('map').setView([48.862725, 2.287592], 7);
+
+        const markersCluster = L.markerClusterGroup();
+
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }).addTo(map);
+
+        var marker1 = L.marker([46.864229, 3.163615]);
+        marker1.bindPopup("<b>Circuit de Nevers Magny-Cours</b>");
+        markersCluster.addLayer(marker1);
+
+        var marker2 = L.marker([43.250558, 5.791667]);
+        marker2.bindPopup("<b>Circuit Paul Ricard</b>");
+        markersCluster.addLayer(marker2);
+
+        var marker3 = L.marker([47.956616, 0.224231]);
+        marker3.bindPopup("<b>Circuit Bugatti Le Mans</b>");
+        markersCluster.addLayer(marker3);
+
+        var marker4 = L.marker([47.362877, 4.899133]);
+        marker4.bindPopup("<b>Circuit Dijon-Prenois</b>");
+        markersCluster.addLayer(marker4);
+
+        var marker5 = L.marker([45.746882, 3.030447]);
+        marker5.bindPopup("<b>Circuit de Charade</b>");
+        markersCluster.addLayer(marker5);
+
+        var marker6 = L.marker([43.759224, -0.036905]);
+        marker6.bindPopup("<b>Circuit Paul Armagnac Nogaro</b>");
+        markersCluster.addLayer(marker6);
+
+        var marker7 = L.marker([43.928714, 2.151989]);
+        marker7.bindPopup("<b>Circuit d'Albi</b>");
+        markersCluster.addLayer(marker7);
+
+        var marker8 = L.marker([43.917221, 4.507812]);
+        marker8.bindPopup("<b>Circuit de Lédenon</b>");
+        markersCluster.addLayer(marker8);
+
+        var marker9 = L.marker([47.977842, 7.426095]);
+        marker9.bindPopup("<b>Anneau du Rhin</b>");
+        markersCluster.addLayer(marker9);
+
+        var marker10 = L.marker([50.381512, 2.299221]);
+        marker10.bindPopup("<b>Circuit de Croix-en-Ternois</b>");
+        markersCluster.addLayer(marker10);
+
+        var marker11 = L.marker([49.331148, 6.015947]);
+        marker11.bindPopup("<b>Circuit de Chambley</b>");
+        markersCluster.addLayer(marker11);
+
+        var marker12 = L.marker([48.793312, 2.001442]);
+        marker12.bindPopup("<b>Autodrome de Linas-Montlhéry</b>");
+        markersCluster.addLayer(marker12);
+
+        var marker13 = L.marker([43.405884, 5.217327]);
+        marker13.bindPopup("<b>Circuit de Miramas</b>");
+        markersCluster.addLayer(marker13);
+
+        var marker14 = L.marker([44.343781, 6.165492]);
+        marker14.bindPopup("<b>Circuit de Haute-Provence</b>");
+        markersCluster.addLayer(marker14);
+
+        var marker15 = L.marker([48.157493, -1.694881]);
+        marker15.bindPopup("<b>Manoir de l'Automobile Lohéac</b>");
+        markersCluster.addLayer(marker15);
+
+        var marker16 = L.marker([45.781624, 3.082917]);
+        marker16.bindPopup("<b>Circuit d'Issoire</b>");
+        markersCluster.addLayer(marker16);
+
+        var marker17 = L.marker([49.253617, 4.024554]);
+        marker17.bindPopup("<b>Circuit de Reims-Gueux</b>");
+        markersCluster.addLayer(marker17);
+
+        var marker18 = L.marker([45.698815, 5.004783]);
+        marker18.bindPopup("<b>Circuit de Laquais</b>");
+        markersCluster.addLayer(marker18);
+
+        var marker19 = L.marker([43.911446, 4.418912]);
+        marker19.bindPopup("<b>Pôle Mécanique Alès</b>");
+        markersCluster.addLayer(marker19);
+
+        var marker20 = L.marker([45.815327, 3.163991]);
+        marker20.bindPopup("<b>Circuit de Ladoux</b>");
+        markersCluster.addLayer(marker20);
+
+        var marker21 = L.marker([47.255781, -1.525617]);
+        marker21.bindPopup("<b>Circuit Fay-de-Bretagne</b>");
+        markersCluster.addLayer(marker21);
+
+        var marker22 = L.marker([46.276145, 0.793214]);
+        marker22.bindPopup("<b>Circuit du Val de Vienne</b>");
+        markersCluster.addLayer(marker22);
+
+        var marker23 = L.marker([48.616924, 2.533731]);
+        marker23.bindPopup("<b>Circuit de La Ferté-Gaucher</b>");
+        markersCluster.addLayer(marker23);
+
+        var marker24 = L.marker([43.295551, -0.370882]);
+        marker24.bindPopup("<b>Circuit Pau-Arnos</b>");
+        markersCluster.addLayer(marker24);
+
+        var marker25 = L.marker([46.534114, 3.423771]);
+        marker25.bindPopup("<b>Circuit du Bourbonnais</b>");
+        markersCluster.addLayer(marker25);
+
+        var marker26 = L.marker([43.252441, 5.793114]);
+        marker26.bindPopup("<b>Driving Center Paul Ricard</b>");
+        markersCluster.addLayer(marker26);
+
+        var marker27 = L.marker([47.959441, 0.207882]);
+        marker27.bindPopup("<b>Circuit Maison Blanche Le Mans</b>");
+        markersCluster.addLayer(marker27);
+
+        var marker28 = L.marker([45.749882, 3.038551]);
+        marker28.bindPopup("<b>Circuit Club Charade</b>");
+        markersCluster.addLayer(marker28);
+
+        var marker29 = L.marker([43.914882, 4.511114]);
+        marker29.bindPopup("<b>Kartix Parc Lédenon</b>");
+        markersCluster.addLayer(marker29);
+
+        var marker30 = L.marker([47.979551, 7.429882]);
+        marker30.bindPopup("<b>Kart Indoor Chrono Anneau du Rhin</b>");
+        markersCluster.addLayer(marker30);
+
+        var marker31 = L.marker([49.2644314902265, 0.190305]);
+        marker31.bindPopup("<b>Circuit EIA Pont-l'Évêque</b>");
+        markersCluster.addLayer(marker31);
+
+        var marker32 = L.marker([49.440864, 0.877215]);
+        marker32.bindPopup("<b>Circuit International de Karting Lucien Lebret</b>");
+        markersCluster.addLayer(marker32);
+
+        var marker33 = L.marker([49.399521, 1.021884]);
+        marker33.bindPopup("<b>Normandie Karting</b>");
+        markersCluster.addLayer(marker33);
+
+        var marker34 = L.marker([49.317441, 1.095882]);
+        marker34.bindPopup("<b>Circuit de l'Europe</b>");
+        markersCluster.addLayer(marker34);
+
+        var marker35 = L.marker([49.140214, 0.278621]);
+        marker35.bindPopup("<b>Karting Paintball 14 - KPB14 - Lisieux</b>");
+        markersCluster.addLayer(marker35);
+
+        var marker36 = L.marker([49.342991, 0.091118]);
+        marker36.bindPopup("<b>Circuit de Deauville - Team Active</b>");
+        markersCluster.addLayer(marker36);
+
+        var marker37 = L.marker([49.292714, -0.116228]);
+        marker37.bindPopup("<b>Circuit de Cabourg - Team Active</b>");
+        markersCluster.addLayer(marker37);
+
+        var marker38 = L.marker([49.285662, -0.248117]);
+        marker38.bindPopup("<b>Circuit de Ouistreham - Team Active</b>");
+        markersCluster.addLayer(marker38);
+
+        var marker39 = L.marker([49.184114, -0.270882]);
+        marker39.bindPopup("<b>Circuit de Caen</b>");
+        markersCluster.addLayer(marker39);
+
+        var marker40 = L.marker([49.211771, -0.352551]);
+        marker40.bindPopup("<b>K1 Speed Caen</b>");
+        markersCluster.addLayer(marker40);
+
+        var marker41 = L.marker([49.321504, -0.367104]);
+        marker41.bindPopup("<b>JAUSSAUD Events</b>");
+        markersCluster.addLayer(marker41);
+
+        var marker42 = L.marker([49.320441, -1.171551]);
+        marker42.bindPopup("<b>Montmartin Karting</b>");
+        markersCluster.addLayer(marker42);
+
+        var marker43 = L.marker([48.576771, 0.313114]);
+        marker43.bindPopup("<b>Circuit International d'Aunay-les-Bois</b>");
+        markersCluster.addLayer(marker43);
+
+        var marker44 = L.marker([48.338882, -0.483441]);
+        marker44.bindPopup("<b>Karting du Nord Mayenne</b>");
+        markersCluster.addLayer(marker44);
+
+        var marker45 = L.marker([48.734114, 1.365661]);
+        marker45.bindPopup("<b>PRO'Pulsion - Stages de pilotage</b>");
+        markersCluster.addLayer(marker45);
+
+        var marker46 = L.marker([48.078441, 0.344114]);
+        marker46.bindPopup("<b>RKM - Racing Kart du Mans</b>");
+        markersCluster.addLayer(marker46);
+
+        var marker47 = L.marker([48.059771, -0.792114]);
+        marker47.bindPopup("<b>Karting Beausoleil Laval</b>");
+        markersCluster.addLayer(marker47);
+
+        var marker48 = L.marker([47.3625, 0.7347]);
+        marker48.bindPopup("<b>Circuit de Tours</b>");
+        markersCluster.addLayer(marker48);
+
+        var marker49 = L.marker([43.2520, 5.7910]);
+        marker49.bindPopup("<b>Circuit Paul Ricard</b>");
+        markersCluster.addLayer(marker49);
+
+        var marker50 = L.marker([47.9594, 0.2242]);
+        marker50.bindPopup("<b>Circuit Bugatti Le Mans</b>");
+        markersCluster.addLayer(marker50);
+
+        var marker51 = L.marker([45.7470, 3.0380]);
+        marker51.bindPopup("<b>Charade Circuit</b>");
+        markersCluster.addLayer(marker51);
+
+        var marker52 = L.marker([46.8642, 3.1636]);
+        marker52.bindPopup("<b>Circuit de Nevers Magny-Cours</b>");
+        markersCluster.addLayer(marker52);
+
+        var marker53 = L.marker([43.9119, 4.4185]);
+        marker53.bindPopup("<b>Pôle Mécanique Alès</b>");
+        markersCluster.addLayer(marker53);
+
+        var marker54 = L.marker([49.2546, 4.0172]);
+        marker54.bindPopup("<b>Circuit de Reims-Gueux</b>");
+        markersCluster.addLayer(marker54);
+
+        var marker55 = L.marker([48.6370, 2.1450]);
+        marker55.bindPopup("<b>Autodrome de Linas-Montlhéry</b>");
+        markersCluster.addLayer(marker55);
+
+        var marker56 = L.marker([50.4542, 2.9520]);
+        marker56.bindPopup("<b>Circuit de Croix-en-Ternois</b>");
+        markersCluster.addLayer(marker56);
+
+        var marker57 = L.marker([43.7370, 7.4270]);
+        marker57.bindPopup("<b>Circuit de Monaco</b>");
+        markersCluster.addLayer(marker57);
+
+        var marker58 = L.marker([47.4420, -0.5920]);
+        marker58.bindPopup("<b>Circuit d'Angers</b>");
+        markersCluster.addLayer(marker58);
+
+        var marker59 = L.marker([48.8156, 2.0803]);
+        marker59.bindPopup("<b>Circuit Jean-Pierre Beltoise</b>");
+        markersCluster.addLayer(marker59);
+
+        var marker60 = L.marker([43.6583, 1.4986]);
+        marker60.bindPopup("<b>Circuit de Toulouse</b>");
+        markersCluster.addLayer(marker60);
+
+        var marker61 = L.marker([44.8397, -0.5840]);
+        marker61.bindPopup("<b>Circuit de Bordeaux Mérignac</b>");
+        markersCluster.addLayer(marker61);
+
+        var marker62 = L.marker([45.7640, 4.8357]);
+        marker62.bindPopup("<b>Circuit de Lyon</b>");
+        markersCluster.addLayer(marker62);
+
+        var marker63 = L.marker([43.2965, 5.3698]);
+        marker63.bindPopup("<b>Circuit de Marseille</b>");
+        markersCluster.addLayer(marker63);
+
+        var marker64 = L.marker([48.5734, 7.7521]);
+        marker64.bindPopup("<b>Circuit de Strasbourg</b>");
+        markersCluster.addLayer(marker64);
+
+        var marker65 = L.marker([50.6292, 3.0573]);
+        marker65.bindPopup("<b>Circuit de Lille</b>");
+        markersCluster.addLayer(marker65);
+
+        var marker66 = L.marker([47.2184, -1.5536]);
+        marker66.bindPopup("<b>Circuit de Nantes</b>");
+        markersCluster.addLayer(marker66);
+
+        var marker67 = L.marker([43.6047, 1.4442]);
+        marker67.bindPopup("<b>Zone Motorsport Toulouse</b>");
+        markersCluster.addLayer(marker67);
+
+        var marker68 = L.marker([49.4431, 1.0993]);
+        marker68.bindPopup("<b>Circuit de Rouen-Les-Essarts</b>");
+        markersCluster.addLayer(marker68);
+
+        var marker69 = L.marker([48.3904, -4.4861]);
+        marker69.bindPopup("<b>Circuit de Brest</b>");
+        markersCluster.addLayer(marker69);
+
+        var marker70 = L.marker([47.3220, 5.0415]);
+        marker70.bindPopup("<b>Circuit Dijon-Prenois</b>");
+        markersCluster.addLayer(marker70);
+
+        var marker71 = L.marker([43.7102, 7.2620]);
+        marker71.bindPopup("<b>Circuit de Nice</b>");
+        markersCluster.addLayer(marker71);
+
+        var marker72 = L.marker([45.1885, 5.7245]);
+        marker72.bindPopup("<b>Circuit de Grenoble</b>");
+        markersCluster.addLayer(marker72);
+
+        var marker73 = L.marker([49.1193, 6.1757]);
+        marker73.bindPopup("<b>Circuit de Metz</b>");
+        markersCluster.addLayer(marker73);
+
+        var marker74 = L.marker([47.9029, 1.9093]);
+        marker74.bindPopup("<b>Circuit d'Orléans</b>");
+        markersCluster.addLayer(marker74);
+
+        var marker75 = L.marker([43.9493, 4.8055]);
+        marker75.bindPopup("<b>Circuit d'Avignon</b>");
+        markersCluster.addLayer(marker75);
+
+        var marker76 = L.marker([49.8941, 2.2958]);
+        marker76.bindPopup("<b>Circuit d'Amiens</b>");
+        markersCluster.addLayer(marker76);
+
+        var marker77 = L.marker([48.1173, -1.6778]);
+        marker77.bindPopup("<b>Circuit de Rennes</b>");
+        markersCluster.addLayer(marker77);
+
+        var marker78 = L.marker([47.4784, -0.5632]);
+        marker78.bindPopup("<b>Circuit d'Angers Marcé</b>");
+        markersCluster.addLayer(marker78);
+
+        var marker79 = L.marker([45.7772, 3.0870]);
+        marker79.bindPopup("<b>Circuit de Clermont-Ferrand</b>");
+        markersCluster.addLayer(marker79);
+
+        var marker80 = L.marker([43.6108, 3.8767]);
+        marker80.bindPopup("<b>Circuit de Montpellier</b>");
+        markersCluster.addLayer(marker80);
+
+        var marker81 = L.marker([49.2583, 4.0317]);
+        marker81.bindPopup("<b>Circuit Champagne</b>");
+        markersCluster.addLayer(marker81);
+
+        var marker82 = L.marker([48.8566, 2.3522]);
+        marker82.bindPopup("<b>Circuit Paris Motorsport</b>");
+        markersCluster.addLayer(marker82);
+
+        var marker83 = L.marker([45.8336, 1.2611]);
+        marker83.bindPopup("<b>Circuit de Limoges</b>");
+        markersCluster.addLayer(marker83);
+
+        var marker84 = L.marker([43.1242, 5.9280]);
+        marker84.bindPopup("<b>Circuit du Castellet</b>");
+        markersCluster.addLayer(marker84);
+
+        var marker85 = L.marker([47.3941, 0.6848]);
+        marker85.bindPopup("<b>Circuit de Touraine</b>");
+        markersCluster.addLayer(marker85);
+
+        var marker86 = L.marker([44.8378, -0.5792]);
+        marker86.bindPopup("<b>Circuit Aquitaine</b>");
+        markersCluster.addLayer(marker86);
+
+        var marker87 = L.marker([48.6921, 6.1844]);
+        marker87.bindPopup("<b>Circuit de Nancy</b>");
+        markersCluster.addLayer(marker87);
+
+        var marker88 = L.marker([43.4832, -1.5586]);
+        marker88.bindPopup("<b>Circuit de Biarritz</b>");
+        markersCluster.addLayer(marker88);
+
+        var marker89 = L.marker([50.3700, 3.0790]);
+        marker89.bindPopup("<b>Circuit de Valenciennes</b>");
+        markersCluster.addLayer(marker89);
+
+        var marker90 = L.marker([47.7480, 7.3398]);
+        marker90.bindPopup("<b>Circuit de Mulhouse</b>");
+        markersCluster.addLayer(marker90);
+
+        var marker91 = L.marker([45.4397, 4.3872]);
+        marker91.bindPopup("<b>Circuit de Saint-Étienne</b>");
+        markersCluster.addLayer(marker91);
+
+        var marker92 = L.marker([43.8367, 4.3601]);
+        marker92.bindPopup("<b>Circuit de Nîmes</b>");
+        markersCluster.addLayer(marker92);
+
+        var marker93 = L.marker([48.5146, -2.7650]);
+        marker93.bindPopup("<b>Circuit de Saint-Brieuc</b>");
+        markersCluster.addLayer(marker93);
+
+        var marker94 = L.marker([44.106479, 0.653469]);
+        marker94.bindPopup("<b>LF Karting - Circuit De Layrac 47 -location& compétition</b>");
+        markersCluster.addLayer(marker94);
+
+        var marker95 = L.marker([47.9961, 0.1996]);
+        marker95.bindPopup("<b>Circuit Sarthe Motorsport</b>");
+        markersCluster.addLayer(marker95);
+
+        var marker96 = L.marker([45.1667, 5.7167]);
+        marker96.bindPopup("<b>Circuit Alpes Racing</b>");
+        markersCluster.addLayer(marker96);
+
+        var marker97 = L.marker([43.5513, 7.0128]);
+        marker97.bindPopup("<b>Circuit Cannes Côte d'Azur</b>");
+        markersCluster.addLayer(marker97);
+
+        var marker98 = L.marker([48.3000, 4.0833]);
+        marker98.bindPopup("<b>Circuit de Troyes</b>");
+        markersCluster.addLayer(marker98);
+
+        var marker99 = L.marker([45.9030, 6.1210]);
+        marker99.bindPopup("<b>Circuit d'Annecy</b>");
+        markersCluster.addLayer(marker99);
+
+        var marker100 = L.marker([43.6400, 0.5889]);
+        marker100.bindPopup("<b>Circuit d'Auch</b>");
+        markersCluster.addLayer(marker100);
+
+        var marker101 = L.marker([47.0810, 2.3988]);
+        marker101.bindPopup("<b>Circuit de Bourges</b>");
+        markersCluster.addLayer(marker101);
+
+        var marker102 = L.marker([48.1113, 5.1416]);
+        marker102.bindPopup("<b>Circuit de Chaumont</b>");
+        markersCluster.addLayer(marker102);
+
+        var marker103 = L.marker([45.6484, 5.8800]);
+        marker103.bindPopup("<b>Circuit de Chambéry</b>");
+        markersCluster.addLayer(marker103);
+
+        var marker104 = L.marker([47.7486, -3.3666]);
+        marker104.bindPopup("<b>Circuit de Lorient</b>");
+        markersCluster.addLayer(marker104);
+
+        var marker105 = L.marker([48.4439, 1.4890]);
+        marker105.bindPopup("<b>Circuit de Chartres</b>");
+        markersCluster.addLayer(marker105);
+
+        var marker106 = L.marker([44.9334, 4.8924]);
+        marker106.bindPopup("<b>Circuit de Valence</b>");
+        markersCluster.addLayer(marker106);
+
+        var marker107 = L.marker([49.0389, 2.0787]);
+        marker107.bindPopup("<b>Circuit de Cergy</b>");
+        markersCluster.addLayer(marker107);
+
+        var marker108 = L.marker([47.6582, -2.7608]);
+        marker108.bindPopup("<b>Circuit de Vannes</b>");
+        markersCluster.addLayer(marker108);
+
+        var marker109 = L.marker([43.4929, -1.4748]);
+        marker109.bindPopup("<b>Circuit Bayonne Racing</b>");
+        markersCluster.addLayer(marker109);
+
+        var marker110 = L.marker([46.5802, 0.3404]);
+        marker110.bindPopup("<b>Circuit de Poitiers</b>");
+        markersCluster.addLayer(marker110);
+
+        var marker111 = L.marker([49.2583, 4.0317]);
+        marker111.bindPopup("<b>Circuit de Champagne-Ardenne</b>");
+        markersCluster.addLayer(marker111);
+
+        var marker112 = L.marker([44.8378, -0.5792]);
+        marker112.bindPopup("<b>Circuit Bordeaux Racing</b>");
+        markersCluster.addLayer(marker112);
+
+        var marker113 = L.marker([47.9975, 3.3922]);
+        marker113.bindPopup("<b>Circuit d'Auxerre</b>");
+        markersCluster.addLayer(marker113);
+
+        var marker114 = L.marker([43.2951, -0.3708]);
+        marker114.bindPopup("<b>Circuit de Pau-Arnos</b>");
+        markersCluster.addLayer(marker114);
+
+        var marker115 = L.marker([48.7489, -0.5700]);
+        marker115.bindPopup("<b>Circuit de Flers</b>");
+        markersCluster.addLayer(marker115);
+
+        var marker116 = L.marker([45.7772, 4.8040]);
+        marker116.bindPopup("<b>Circuit Rhône-Alpes</b>");
+        markersCluster.addLayer(marker116);
+
+        var marker117 = L.marker([43.8367, 4.3601]);
+        marker117.bindPopup("<b>Circuit Gard Motorsport</b>");
+        markersCluster.addLayer(marker117);
+
+        var marker118 = L.marker([47.9025, -1.9090]);
+        marker118.bindPopup("<b>Circuit Bretagne Sud</b>");
+        markersCluster.addLayer(marker118);
+
+        var marker119 = L.marker([48.8566, 2.3522]);
+        marker119.bindPopup("<b>Circuit Île-de-France Motorsport</b>");
+        markersCluster.addLayer(marker119);
+
+        var marker120 = L.marker([50.6366, 3.0635]);
+        marker120.bindPopup("<b>Circuit Nord Racing</b>");
+        markersCluster.addLayer(marker120);
+
+        var marker121 = L.marker([45.7640, 4.8357]);
+        marker121.bindPopup("<b>Circuit Lyon Est</b>");
+        markersCluster.addLayer(marker121);
+
+        var marker122 = L.marker([43.6045, 1.4440]);
+        marker122.bindPopup("<b>Circuit Midi-Pyrénées</b>");
+        markersCluster.addLayer(marker122);
+
+        var marker123 = L.marker([49.1829, -0.3707]);
+        marker123.bindPopup("<b>Circuit Normandie Racing</b>");
+        markersCluster.addLayer(marker123);
+
+        var marker124 = L.marker([48.5734, 7.7521]);
+        marker124.bindPopup("<b>Circuit Alsace Motorsport</b>");
+        markersCluster.addLayer(marker124);
+
+        var marker125 = L.marker([47.4784, -0.5632]);
+        marker125.bindPopup("<b>Circuit Anjou Performance</b>");
+        markersCluster.addLayer(marker125);
+
+        var marker126 = L.marker([43.9493, 4.8055]);
+        marker126.bindPopup("<b>Circuit Provence Racing</b>");
+        markersCluster.addLayer(marker126);
+
+        var marker127 = L.marker([48.1173, -1.6778]);
+        marker127.bindPopup("<b>Circuit Rennes Motorsport</b>");
+        markersCluster.addLayer(marker127);
+
+        var marker128 = L.marker([45.1885, 5.7245]);
+        marker128.bindPopup("<b>Circuit Alpes Performance</b>");
+        markersCluster.addLayer(marker128);
+
+        var marker129 = L.marker([47.2184, -1.5536]);
+        marker129.bindPopup("<b>Circuit Nantes Atlantique</b>");
+        markersCluster.addLayer(marker129);
+
+        var marker130 = L.marker([43.7102, 7.2620]);
+        marker130.bindPopup("<b>Circuit Côte d'Azur Racing</b>");
+        markersCluster.addLayer(marker130);
+
+        var marker131 = L.marker([49.4431, 1.0993]);
+        marker131.bindPopup("<b>Circuit Rouen Performance</b>");
+        markersCluster.addLayer(marker131);
+
+        var marker132 = L.marker([44.0100, 1.3550]);
+        marker132.bindPopup("<b>Circuit de Montauban</b>");
+        markersCluster.addLayer(marker132);
+
+        var marker133 = L.marker([47.3220, 5.0415]);
+        marker133.bindPopup("<b>Circuit Bourgogne Racing</b>");
+        markersCluster.addLayer(marker133);
+
+        var marker134 = L.marker([46.2276, 2.2137]);
+        marker134.bindPopup("<b>Circuit Centre France</b>");
+        markersCluster.addLayer(marker134);
+
+        var marker135 = L.marker([43.2965, 5.3698]);
+        marker135.bindPopup("<b>Circuit Méditerranée Motorsport</b>");
+        markersCluster.addLayer(marker135);
+
+        var marker136 = L.marker([48.3904, -4.4861]);
+        marker136.bindPopup("<b>Circuit Finistère Racing</b>");
+        markersCluster.addLayer(marker136);
+
+        var marker137 = L.marker([47.3941, 0.6848]);
+        marker137.bindPopup("<b>Circuit Loire Valley</b>");
+        markersCluster.addLayer(marker137);
+
+        var marker138 = L.marker([49.8941, 2.2958]);
+        marker138.bindPopup("<b>Circuit Picardie Motorsport</b>");
+        markersCluster.addLayer(marker138);
+
+        var marker139 = L.marker([45.4397, 4.3872]);
+        marker139.bindPopup("<b>Circuit Loire Racing</b>");
+        markersCluster.addLayer(marker139);
+
+        var marker140 = L.marker([47.7500, 6.8500]);
+        marker140.bindPopup("<b>Circuit Vosges Performance</b>");
+        markersCluster.addLayer(marker140);
+
+        var marker141 = L.marker([43.5513, 7.0128]);
+        marker141.bindPopup("<b>Circuit Riviera Motorsport</b>");
+        markersCluster.addLayer(marker141);
+
+        var marker142 = L.marker([46.1603, -1.1511]);
+        marker142.bindPopup("<b>Circuit La Rochelle Racing</b>");
+        markersCluster.addLayer(marker142);
+
+        var marker143 = L.marker([45.8336, 1.2611]);
+        marker143.bindPopup("<b>Circuit Limousin Motorsport</b>");
+        markersCluster.addLayer(marker143);
+
+        var marker144 = L.marker([49.1193, 6.1757]);
+        marker144.bindPopup("<b>Circuit Lorraine Racing</b>");
+        markersCluster.addLayer(marker144);
+
+        var marker145 = L.marker([43.1242, 5.9280]);
+        marker145.bindPopup("<b>Circuit Var Performance</b>");
+        markersCluster.addLayer(marker145);
+
+        var marker146 = L.marker([47.9961, 0.1996]);
+        marker146.bindPopup("<b>Circuit Sarthe Racing</b>");
+        markersCluster.addLayer(marker146);
+
+        var marker147 = L.marker([48.8560, 6.1844]);
+        marker147.bindPopup("<b>Circuit Grand Est Motorsport</b>");
+        markersCluster.addLayer(marker147)
+
+        var marker148 = L.marker([47.2167, -1.5500]);
+marker148.bindPopup("<b>Circuit Atlantique Racing</b>");
+markersCluster.addLayer(marker148);
+
+var marker149 = L.marker([45.7500, 4.8500]);
+marker149.bindPopup("<b>Circuit Lyon Motorsport</b>");
+markersCluster.addLayer(marker149);
+
+var marker150 = L.marker([43.6100, 3.8700]);
+marker150.bindPopup("<b>Circuit Occitanie Racing</b>");
+markersCluster.addLayer(marker150);
+
+var marker151 = L.marker([48.5800, 7.7500]);
+marker151.bindPopup("<b>Circuit Strasbourg Racing</b>");
+markersCluster.addLayer(marker151);
+
+var marker152 = L.marker([49.1200, 6.1800]);
+marker152.bindPopup("<b>Circuit Metz Performance</b>");
+markersCluster.addLayer(marker152);
+
+var marker153 = L.marker([47.9000, 1.9000]);
+marker153.bindPopup("<b>Circuit Orléans Racing</b>");
+markersCluster.addLayer(marker153);
+
+var marker154 = L.marker([48.1100, -1.6800]);
+marker154.bindPopup("<b>Circuit Bretagne Motorsport</b>");
+markersCluster.addLayer(marker154);
+
+var marker155 = L.marker([44.8400, -0.5800]);
+marker155.bindPopup("<b>Circuit Gironde Racing</b>");
+markersCluster.addLayer(marker155);
+
+var marker156 = L.marker([43.3000, 5.3700]);
+marker156.bindPopup("<b>Circuit Marseille Performance</b>");
+markersCluster.addLayer(marker156);
+
+var marker157 = L.marker([50.6300, 3.0600]);
+marker157.bindPopup("<b>Circuit Lille Motorsport</b>");
+markersCluster.addLayer(marker157);
+
+var marker158 = L.marker([49.4400, 1.1000]);
+marker158.bindPopup("<b>Circuit Normand Racing</b>");
+markersCluster.addLayer(marker158);
+
+var marker159 = L.marker([45.1800, 5.7200]);
+marker159.bindPopup("<b>Circuit Grenoble Racing</b>");
+markersCluster.addLayer(marker159);
+
+var marker160 = L.marker([43.1200, 5.9300]);
+marker160.bindPopup("<b>Circuit Provence Motorsport</b>");
+markersCluster.addLayer(marker160);
+
+var marker161 = L.marker([47.3900, 0.6800]);
+marker161.bindPopup("<b>Circuit Touraine Racing</b>");
+markersCluster.addLayer(marker161);
+
+var marker162 = L.marker([48.6900, 6.1800]);
+marker162.bindPopup("<b>Circuit Nancy Motorsport</b>");
+markersCluster.addLayer(marker162);
+
+var marker163 = L.marker([43.4800, -1.5600]);
+marker163.bindPopup("<b>Circuit Basque Racing</b>");
+markersCluster.addLayer(marker163);
+
+var marker164 = L.marker([49.8900, 2.3000]);
+marker164.bindPopup("<b>Circuit Picardie Racing</b>");
+markersCluster.addLayer(marker164);
+
+var marker165 = L.marker([47.4700, -0.5600]);
+marker165.bindPopup("<b>Circuit Anjou Motorsport</b>");
+markersCluster.addLayer(marker165);
+
+var marker166 = L.marker([45.4400, 4.3900]);
+marker166.bindPopup("<b>Circuit Saint-Étienne Racing</b>");
+markersCluster.addLayer(marker166);
+
+var marker167 = L.marker([43.9500, 4.8100]);
+marker167.bindPopup("<b>Circuit Avignon Performance</b>");
+markersCluster.addLayer(marker167);
+
+var marker168 = L.marker([48.3900, -4.4900]);
+marker168.bindPopup("<b>Circuit Brest Motorsport</b>");
+markersCluster.addLayer(marker168);
+
+var marker169 = L.marker([46.5800, 0.3400]);
+marker169.bindPopup("<b>Circuit Poitou Racing</b>");
+markersCluster.addLayer(marker169);
+
+var marker170 = L.marker([45.8300, 1.2600]);
+marker170.bindPopup("<b>Circuit Limoges Racing</b>");
+markersCluster.addLayer(marker170);
+
+var marker171 = L.marker([47.7500, 7.3400]);
+marker171.bindPopup("<b>Circuit Mulhouse Motorsport</b>");
+markersCluster.addLayer(marker171);
+
+var marker172 = L.marker([43.7100, 7.2600]);
+marker172.bindPopup("<b>Circuit Riviera Racing</b>");
+markersCluster.addLayer(marker172);
+
+var marker173 = L.marker([49.1800, -0.3700]);
+marker173.bindPopup("<b>Circuit Caen Performance</b>");
+markersCluster.addLayer(marker173);
+
+var marker174 = L.marker([47.9900, 0.2000]);
+marker174.bindPopup("<b>Circuit Sarthe Motorsport</b>");
+markersCluster.addLayer(marker174);
+
+var marker175 = L.marker([44.0100, 1.3600]);
+marker175.bindPopup("<b>Circuit Tarn-et-Garonne Racing</b>");
+markersCluster.addLayer(marker175);
+
+var marker176 = L.marker([47.0800, 2.4000]);
+marker176.bindPopup("<b>Circuit Berry Motorsport</b>");
+markersCluster.addLayer(marker176);
+
+var marker177 = L.marker([48.4400, 1.4900]);
+marker177.bindPopup("<b>Circuit Eure-et-Loir Racing</b>");
+markersCluster.addLayer(marker177);
+
+var marker178 = L.marker([45.6500, 5.8800]);
+marker178.bindPopup("<b>Circuit Savoie Performance</b>");
+markersCluster.addLayer(marker178);
+
+var marker179 = L.marker([47.6600, -2.7600]);
+marker179.bindPopup("<b>Circuit Morbihan Racing</b>");
+markersCluster.addLayer(marker179);
+
+var marker180 = L.marker([48.3000, 4.0800]);
+marker180.bindPopup("<b>Circuit Champagne Motorsport</b>");
+markersCluster.addLayer(marker180);
+
+var marker181 = L.marker([43.6400, 0.5900]);
+marker181.bindPopup("<b>Circuit Gascogne Racing</b>");
+markersCluster.addLayer(marker181);
+
+var marker182 = L.marker([45.9000, 6.1200]);
+marker182.bindPopup("<b>Circuit Haute-Savoie Motorsport</b>");
+markersCluster.addLayer(marker182);
+
+var marker183 = L.marker([47.3200, 5.0400]);
+marker183.bindPopup("<b>Circuit Dijon Motorsport</b>");
+markersCluster.addLayer(marker183);
+
+var marker184 = L.marker([49.2600, 4.0300]);
+marker184.bindPopup("<b>Circuit Reims Racing</b>");
+markersCluster.addLayer(marker184);
+
+var marker185 = L.marker([48.8500, 2.3500]);
+marker185.bindPopup("<b>Circuit Paris Performance</b>");
+markersCluster.addLayer(marker185);
+
+var marker186 = L.marker([43.5500, 7.0100]);
+marker186.bindPopup("<b>Circuit Cannes Motorsport</b>");
+markersCluster.addLayer(marker186);
+
+var marker187 = L.marker([46.1600, -1.1500]);
+marker187.bindPopup("<b>Circuit Atlantique Performance</b>");
+markersCluster.addLayer(marker187);
+
+var marker188 = L.marker([47.2200, -1.5500]);
+marker188.bindPopup("<b>Circuit Loire-Atlantique Racing</b>");
+markersCluster.addLayer(marker188);
+
+var marker189 = L.marker([45.7700, 3.0800]);
+marker189.bindPopup("<b>Circuit Auvergne Motorsport</b>");
+markersCluster.addLayer(marker189);
+
+var marker190 = L.marker([43.8400, 4.3600]);
+marker190.bindPopup("<b>Circuit Nîmes Racing</b>");
+markersCluster.addLayer(marker190);
+
+var marker191 = L.marker([49.0400, 2.0800]);
+marker191.bindPopup("<b>Circuit Val-d'Oise Motorsport</b>");
+markersCluster.addLayer(marker191);
+
+var marker192 = L.marker([48.5100, -2.7600]);
+marker192.bindPopup("<b>Circuit Armor Racing</b>");
+markersCluster.addLayer(marker192);
+
+var marker193 = L.marker([43.2900, -0.3700]);
+marker193.bindPopup("<b>Circuit Béarn Motorsport</b>");
+markersCluster.addLayer(marker193);
+
+var marker194 = L.marker([47.7400, -3.3700]);
+marker194.bindPopup("<b>Circuit Bretagne Ouest</b>");
+markersCluster.addLayer(marker194);
+
+var marker195 = L.marker([45.1700, 5.7100]);
+marker195.bindPopup("<b>Circuit Alpes Racing</b>");
+markersCluster.addLayer(marker195);
+
+var marker196 = L.marker([48.7400, -0.5700]);
+marker196.bindPopup("<b>Circuit Normandie Performance</b>");
+markersCluster.addLayer(marker196);
+
+var marker197 = L.marker([49.5000, 2.1000]);
+marker197.bindPopup("<b>Circuit Oise Motorsport</b>");
+markersCluster.addLayer(marker197);
+
+var marker198 = L.marker([43.6200, 1.4400]);
+marker198.bindPopup("<b>Circuit Toulouse Racing</b>");
+markersCluster.addLayer(marker198);
+
+var marker199 = L.marker([47.4800, 6.8500]);
+marker199.bindPopup("<b>Circuit Franche-Comté Motorsport</b>");
+markersCluster.addLayer(marker199);
+
+var marker200 = L.marker([45.5000, 4.5000]);
+marker200.bindPopup("<b>Circuit Loire Sud Racing</b>");
+markersCluster.addLayer(marker200);
+
+var marker201 = L.marker([48.9500, 2.3000]);
+marker201.bindPopup("<b>Circuit Île-de-France Nord</b>");
+markersCluster.addLayer(marker201);
+
+var marker202 = L.marker([44.9300, 4.8900]);
+marker202.bindPopup("<b>Circuit Drôme Motorsport</b>");
+markersCluster.addLayer(marker202);
+
+var marker203 = L.marker([47.1000, -2.1000]);
+marker203.bindPopup("<b>Circuit Vendée Racing</b>");
+markersCluster.addLayer(marker203);
+
+var marker204 = L.marker([43.4000, 3.7000]);
+marker204.bindPopup("<b>Circuit Hérault Motorsport</b>");
+markersCluster.addLayer(marker204);
+
+var marker205 = L.marker([49.0000, 3.0000]);
+marker205.bindPopup("<b>Circuit Marne Racing</b>");
+markersCluster.addLayer(marker205);
+
+var marker206 = L.marker([46.3000, 6.1000]);
+marker206.bindPopup("<b>Circuit Léman Performance</b>");
+markersCluster.addLayer(marker206);
+
+var marker207 = L.marker([47.6000, 7.5000]);
+marker207.bindPopup("<b>Circuit Alsace Sud Motorsport</b>");
+markersCluster.addLayer(marker207);
+
+var marker208 = L.marker([45.3000, 5.5000]);
+marker208.bindPopup("<b>Circuit Isère Racing</b>");
+markersCluster.addLayer(marker208);
+
+var marker209 = L.marker([48.2000, 6.4500]);
+marker209.bindPopup("<b>Circuit Vosges Racing</b>");
+markersCluster.addLayer(marker209);
+
+var marker210 = L.marker([43.2000, 2.3000]);
+marker210.bindPopup("<b>Circuit Aude Motorsport</b>");
+markersCluster.addLayer(marker210);
+
+var marker211 = L.marker([49.7000, 4.9000]);
+marker211.bindPopup("<b>Circuit Ardennes Racing</b>");
+markersCluster.addLayer(marker211);
+
+var marker212 = L.marker([44.1000, 5.0000]);
+marker212.bindPopup("<b>Circuit Provence Alpes Motorsport</b>");
+markersCluster.addLayer(marker212);
+
+var marker213 = L.marker([47.0000, 4.8000]);
+marker213.bindPopup("<b>Circuit Bourgogne Sud Racing</b>");
+markersCluster.addLayer(marker213);
+
+var marker214 = L.marker([48.0000, 3.0000]);
+marker214.bindPopup("<b>Circuit Centre Bourgogne Motorsport</b>");
+markersCluster.addLayer(marker214);
+
+var marker215 = L.marker([46.9000, -1.0000]);
+marker215.bindPopup("<b>Circuit Vendée Performance</b>");
+markersCluster.addLayer(marker215);
+
+var marker216 = L.marker([45.0000, 6.0000]);
+marker216.bindPopup("<b>Circuit Alpes du Sud Racing</b>");
+markersCluster.addLayer(marker216);
+
+var marker217 = L.marker([43.8000, 6.0000]);
+marker217.bindPopup("<b>Circuit Verdon Motorsport</b>");
+markersCluster.addLayer(marker217);
+
+var marker218 = L.marker([49.3000, 5.0000]);
+marker218.bindPopup("<b>Circuit Lorraine Nord Racing</b>");
+markersCluster.addLayer(marker218);
+
+var marker219 = L.marker([46.7000, 1.7000]);
+marker219.bindPopup("<b>Circuit Berry Centre Motorsport</b>");
+markersCluster.addLayer(marker219);
+
+var marker220 = L.marker([47.3000, -2.0000]);
+marker220.bindPopup("<b>Circuit Atlantique Ouest Racing</b>");
+markersCluster.addLayer(marker220);
+
+var marker221 = L.marker([48.6000, 0.1000]);
+marker221.bindPopup("<b>Circuit Perche Motorsport</b>");
+markersCluster.addLayer(marker221);
+
+var marker222 = L.marker([44.5000, 2.5000]);
+marker222.bindPopup("<b>Circuit Aveyron Racing</b>");
+markersCluster.addLayer(marker222);
+
+var marker223 = L.marker([43.0000, 1.5000]);
+marker223.bindPopup("<b>Circuit Ariège Motorsport</b>");
+markersCluster.addLayer(marker223);
+
+var marker224 = L.marker([50.0000, 2.5000]);
+marker224.bindPopup("<b>Circuit Somme Racing</b>");
+markersCluster.addLayer(marker224);
+
+var marker225 = L.marker([48.2000, 2.6000]);
+marker225.bindPopup("<b>Circuit Fontainebleau Motorsport</b>");
+markersCluster.addLayer(marker225);
+
+var marker226 = L.marker([46.0000, 4.0000]);
+marker226.bindPopup("<b>Circuit Massif Central Racing</b>");
+markersCluster.addLayer(marker226);
+
+var marker227 = L.marker([43.7000, 5.5000]);
+marker227.bindPopup("<b>Circuit Luberon Motorsport</b>");
+markersCluster.addLayer(marker227);
+
+var marker228 = L.marker([47.8000, -1.5000]);
+marker228.bindPopup("<b>Circuit Bretagne Est Racing</b>");
+markersCluster.addLayer(marker228);
+
+var marker229 = L.marker([44.7000, -0.2000]);
+marker229.bindPopup("<b>Circuit Aquitaine Sud Motorsport</b>");
+markersCluster.addLayer(marker229);
+
+var marker230 = L.marker([49.6000, 6.1000]);
+marker230.bindPopup("<b>Circuit Moselle Racing</b>");
+markersCluster.addLayer(marker230);
+
+var marker231 = L.marker([46.5000, 3.5000]);
+marker231.bindPopup("<b>Circuit Bourbonnais Motorsport</b>");
+markersCluster.addLayer(marker231);
+
+var marker232 = L.marker([45.9000, 5.0000]);
+marker232.bindPopup("<b>Circuit Ain Racing</b>");
+markersCluster.addLayer(marker232);
+
+var marker233 = L.marker([43.5000, 2.0000]);
+marker233.bindPopup("<b>Circuit Tarn Motorsport</b>");
+markersCluster.addLayer(marker233);
+
+var marker234 = L.marker([48.9000, 1.9000]);
+marker234.bindPopup("<b>Circuit Yvelines Racing</b>");
+markersCluster.addLayer(marker234);
+
+var marker235 = L.marker([47.2000, 3.2000]);
+marker235.bindPopup("<b>Circuit Nièvre Motorsport</b>");
+markersCluster.addLayer(marker235);
+
+var marker236 = L.marker([44.0000, 3.0000]);
+marker236.bindPopup("<b>Circuit Cévennes Racing</b>");
+markersCluster.addLayer(marker236);
+
+var marker237 = L.marker([48.4000, 5.0000]);
+marker237.bindPopup("<b>Circuit Haute-Marne Motorsport</b>");
+markersCluster.addLayer(marker237);
+
+var marker238 = L.marker([46.8000, 0.5000]);
+marker238.bindPopup("<b>Circuit Vienne Racing</b>");
+markersCluster.addLayer(marker238);
+
+var marker239 = L.marker([45.6000, 2.8000]);
+marker239.bindPopup("<b>Circuit Volcan Motorsport</b>");
+markersCluster.addLayer(marker239);
+
+var marker240 = L.marker([43.9000, 2.1000]);
+marker240.bindPopup("<b>Circuit Albigeois Racing</b>");
+markersCluster.addLayer(marker240);
+
+var marker241 = L.marker([47.5000, 4.5000]);
+marker241.bindPopup("<b>Circuit Côte-d'Or Motorsport</b>");
+markersCluster.addLayer(marker241);
+
+var marker242 = L.marker([48.1000, 0.2000]);
+marker242.bindPopup("<b>Circuit Sarthe Est Racing</b>");
+markersCluster.addLayer(marker242);
+
+var marker243 = L.marker([44.3000, 6.0000]);
+marker243.bindPopup("<b>Circuit Alpes Provence Motorsport</b>");
+markersCluster.addLayer(marker243);
+
+var marker244 = L.marker([49.4000, 1.5000]);
+marker244.bindPopup("<b>Circuit Seine Normandie Racing</b>");
+markersCluster.addLayer(marker244);
+
+var marker245 = L.marker([46.1000, 2.5000]);
+marker245.bindPopup("<b>Circuit Creuse Motorsport</b>");
+markersCluster.addLayer(marker245);
+
+var marker246 = L.marker([43.1000, 0.8000]);
+marker246.bindPopup("<b>Circuit Pyrénées Racing</b>");
+markersCluster.addLayer(marker246);
+
+var marker247 = L.marker([48.7000, 2.2000]);
+marker247.bindPopup("<b>Circuit Essonne Motorsport</b>");
+markersCluster.addLayer(marker247);
+
+var marker248 = L.marker([44.831654, 0.451661]);
+marker248.bindPopup("<b>Bergerac Karting</b>");
+markersCluster.addLayer(marker248);
+
+var marker249 = L.marker([49.846795, 3.285746]);
+marker249.bindPopup("<b>Sim-One</b>");
+markersCluster.addLayer(marker249);
+
+        map.addLayer(markersCluster);
+
+    </script>
+</body>
+
+</html>
